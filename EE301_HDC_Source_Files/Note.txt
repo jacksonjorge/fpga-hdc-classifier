@@ -1,0 +1,5 @@
+If the VHDL files don't work for some reason I also attached the VHDL code as txt files
+The HDC_TB is a simulation source
+The HDC_Timing is a constraint
+The RAM_v1, HDC_Datapath, HDC_Controller, HDC_Top are design sources
+I also attached an image in this file that shows the code hierarchy named VivadoHierarchy
